@@ -1,0 +1,9 @@
+# Ignore sensitive config
+config/db.php
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore PHP logs
+*.log
